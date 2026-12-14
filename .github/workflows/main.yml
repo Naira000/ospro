@@ -9,5 +9,5 @@ jobs:
 
     steps:
       - uses: actions/checkout@v3
-      - name: docker login --username ${{secrets.docker username}} --password ${{secrets.docker password}}
+      - name: docker login --username ${{secrets.DOCKER_NAME}} --password ${{secrets.DOCKER_PASS}}
       
