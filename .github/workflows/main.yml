@@ -9,5 +9,5 @@ jobs:
 
     steps:
       - uses: actions/checkout@v3
-      - name: dockerl login --username nairaa --password dckr_pat_r9bDBOi5Eaw6i-23xQtQitxYrvQ
+      - name: dockerl login --username ${{secrets.docker username}} --password ${{secrets.docker password}}
       
