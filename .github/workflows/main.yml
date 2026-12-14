@@ -12,6 +12,6 @@ jobs:
       - name: "Docker login"
         run: docker login -u ${{ secrets.DOCKER_NAME }} -p ${{ secrets.DOCKER_PASS }}
       - name: "building image"
-        run: docker build -t ${{ secrets.DOCKER_NAME }}/os .
+        run: docker build -f "docker file" -t ${{ secrets.DOCKER_NAME }}/os .
       - name: "push to dockerhub"
         run: docker push ${{ secrets.DOCKER_NAME }}/os
